@@ -1,0 +1,52 @@
+{
+  "subsets": {
+    "uav-2021": {
+      "val": {
+        "images": 131,
+        "boxes": 361
+      },
+      "train": {
+        "images": 457,
+        "boxes": 1320
+      },
+      "test": {
+        "images": 65,
+        "boxes": 185
+      }
+    },
+    "uav-2022": {
+      "train": {
+        "images": 281,
+        "boxes": 462
+      },
+      "test": {
+        "images": 41,
+        "boxes": 69
+      },
+      "val": {
+        "images": 80,
+        "boxes": 130
+      }
+    },
+    "uav-2023": {
+      "train": {
+        "images": 114,
+        "boxes": 171
+      },
+      "val": {
+        "images": 32,
+        "boxes": 54
+      },
+      "test": {
+        "images": 18,
+        "boxes": 27
+      }
+    }
+  },
+  "classes": {
+    "class_0": 1194,
+    "class_1": 1585
+  },
+  "box_rel_size_median": 0.015680946240581275,
+  "box_px_at_imgsz_median": 20.071611187944033
+}
