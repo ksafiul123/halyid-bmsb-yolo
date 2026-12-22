@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this model or code, please cite it as below, and also cite the Haly.ID dataset (doi:10.5281/zenodo.20431348)."
+title: "Brown marmorated stink bug detector: YOLO11s fine-tuned on Haly.ID UAV imagery"
+type: software
+authors:
+  - family-names: "Karim"
+    given-names: "MD. Safiul"
+version: 1.0.0
+date-released: "2026-12-22"
+license: AGPL-3.0-only
+repository-code: "https://github.com/ksafiul123/halyid-bmsb-yolo"
+url: "https://huggingface.co/ksafiul123/halyid-bmsb-yolo11s"
+doi: "10.5281/zenodo.25544931"
+abstract: "YOLO11s object detector fine-tuned to locate adult brown marmorated stink bugs (Halyomorpha halys) in UAV images of pear orchards (Haly.ID dataset, 2021-2023). Includes the training and evaluation notebook, PyTorch and ONNX weights, and test results (mAP50 0.70)."
+keywords:
+  - object detection
+  - YOLO
+  - Halyomorpha halys
+  - precision agriculture
+  - UAV
+  - pest monitoring

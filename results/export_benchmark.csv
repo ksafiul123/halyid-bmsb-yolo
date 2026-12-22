@@ -1,0 +1,4 @@
+format,size_MB,mAP50,mAP50-95,inference_ms_per_img
+PyTorch .pt (FP32),19.3,0.6974,0.3671,27.6
+ONNX,38.4,0.7052,0.3715,1210.2
+TensorRT .engine (FP16),316.1,0.7039,0.3647,13.1
